@@ -22,7 +22,7 @@ This service is responsible for the initial storage of the state and encryption 
 
 
 ## OAuth service:
-Generic standalone service to generate the redirection URL and handle the exchange of the authorization code for the access tokens. This service managed the authorization server related tasks and credentials.
+Generic standalone service to generate the redirection URL and handle the exchange of the authorization code for the access tokens. This service manages the authorization server related tasks and credentials.
 
 
 [![API documentation](https://img.shields.io/badge/Documentation-white?style=flat-square&logo=swagger&color=43CA61&labelColor=43CA61&logoColor=black)](https://demo.api.linx.twenty57.net/oauthapi/swagger) 
