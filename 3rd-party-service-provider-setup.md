@@ -1,5 +1,3 @@
-# Service provider setup
-
 ## App registration
 
 You will need to register an application and generate client identifiers on the service providers developers portal before being able to authorize the Linx service:
