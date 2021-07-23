@@ -198,8 +198,6 @@ The Google APIs work as separate instances but share common scopes. When configu
 #### Request Urls
 Requests made to the Salesforce API must use a unique URL which is based on their instance name. This name needs to be retrieved using the [Identity Url](https://help.salesforce.com/articleView?id=remoteaccess_using_openid.htm&type=0) from Salesforce. This identity url can be retrieved by [querying for user info](https://help.salesforce.com/articleView?id=sf.remoteaccess_using_userinfo_endpoint.htm&type=5) with the access token string.
 
-#### Token expiry
-Tokens expire every 10 minutes which is shorter than the usual. This means that Salesforce access tokens need to be refreshed at a regular interval. Due to the runtime design of the encryption, refreshing tokens without a user interaction is not possible currently so a user needs to keep this in mind.
 
 ### Useful resources:
 [![](https://img.shields.io/badge/-Connected_Apps_and_OAuth_2.0-white?style=flat-square&logo=salesforce&logoColor=white&labelColor=17A0DB)](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_oauth_and_connected_apps.htm)
