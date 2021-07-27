@@ -113,9 +113,9 @@ The levels of access varies depending on the tenant type, read more [here](https
 ### Useful resources:
 [![](https://img.shields.io/badge/-Authentication_and_authorization_basics_for_Microsoft_Graph-white?style=flat-square&logo=microsoft&logoColor=graywhite&labelColor=F25022)](https://docs.microsoft.com/en-us/graph/auth/auth-concepts)
 
+[![](https://img.shields.io/badge/-Permissions_reference-white?style=flat-square&logo=microsoft&logoColor=graywhite&labelColor=F25022)](https://docs.microsoft.com/en-us/graph/permissions-reference)
+
 [![](https://img.shields.io/badge/-Azure_portal-white?style=flat-square&logo=microsoftazure&logoColor=graywhite&labelColor=007FFF)](https://apps.dev.microsoft.com/?referrer=https%3a%2f%2fstackoverflow.com%2f#/appList)
-
-
 
 ---
 
